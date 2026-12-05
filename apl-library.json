@@ -1,0 +1,20 @@
+{
+  "name": "security",
+  "package": "security",
+  "version": "1.0.0",
+  "title": "مكتبة security — مكتبة security للغة APL للغة APL",
+  "description": "مكتبة security للغة APL. كلمات عربية للغة APL تلف حزمة security.",
+  "entry": "security_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "security"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "security"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-security"
+}
