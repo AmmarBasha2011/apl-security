@@ -3,7 +3,7 @@
  "package": "security",
  "version": "1.0.0",
  "title": "مكتبة security للغة APL",
- "description": "مكتبة security للغة APL. كلمات عربية للغة APL تلف حزمة security.",
+ "description": "أدوات أمنية للتحقق من المدخلات بأسماء عربية: الطلبات والأوامر الآمنة.",
  "entry": "security_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
